@@ -6,7 +6,7 @@ This guide goes through the various methods used to install **Macao**.
 
 Before we begin, make sure you have a fresh version of Node.js installed. The current Long Term Support (LTS) release is an ideal starting point. You may run into a variety of issues with the older versions as they may be missing functionality **Macao** and/or its related packages require.
 
-## Local Installation(#local-installation)
+## [Local Installation](#local-installation)
 
 The latest **Macao** release is:
 
@@ -21,7 +21,7 @@ npm install --save macao@<version>
 
 Installing locally is what we recommend for most projects. This makes it easier to upgrade projects individually when breaking changes are introduced.
 
-## Global Installation(#global-installation)
+## [Global Installation](#global-installation)
 
 The following NPM installation will make **Macao** available globally:
 
