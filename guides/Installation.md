@@ -1,5 +1,3 @@
-# Installation
-
 This guide goes through the various methods used to install **Macao**.
 
 ## [Pre-requisites](#pre-requisites)
