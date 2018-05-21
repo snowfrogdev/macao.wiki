@@ -1,0 +1,5 @@
+* [Guides](Guides)
+* [Installation](Installation)
+  * [Pre-requisites](pre-requisites)
+  * [Local Installation](local-installation)
+  * [Global Installation](global-installation)
