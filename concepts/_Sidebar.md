@@ -4,4 +4,4 @@
   * [Generating Actions](Concepts#generating-actions)
   * [Applying an Action](Concepts#apply-an-action)
   * [Is the Game Over](Concepts#is-the-game-over)
-  * [Did I Win? Did I lose? By how much?](Concepts#did-i-win)
+  * [Did I Win? Did I lose? By how much?](Concepts#did-i-win-did-i-lose-by-how-much)
